@@ -1,6 +1,6 @@
 # Aryan Jain
 
-[View my portfolio](https://ari-j3104.github.io/)
+[View my portfolio](https://ari-j3104.github.io/portfolio-Ari-J3104.github.io/)
 
 This is a static GitHub Pages website. Open `index.html` in a browser to preview the site locally. All site paths are relative, so the same files work in a project subdirectory.
 
@@ -26,7 +26,7 @@ The homepage belongs at the top level of the repository. If using branch publish
 
 ## Sources
 
-- Portfolio chart — median forecasts and 90% intervals from Tables 2 and 3 of the [capstone paper](pdfs/portfolio-risk.pdf).
+- Portfolio chart — median forecasts and 90% intervals from Tables 4 and 5 of the [capstone paper](pdfs/portfolio-risk.pdf).
 - Steam chart — six- and twelve-month launch retention errors from [Steam Game Intelligence](https://github.com/Ari-J3104/steam-game-intelligence). Light bars show persistence and dark bars show the model.
 - Volatility chart — monthly averages of available daily closes for Cboe VIX from January 2000 through December 2025, via [FRED series VIXCLS](https://fred.stlouisfed.org/series/VIXCLS). See the [credit spread analysis](pdfs/credit-spreads.pdf).
 - DM Sans is included under the [SIL Open Font License](assets/OFL.txt).
