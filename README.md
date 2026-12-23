@@ -1,6 +1,6 @@
 # Aryan Jain
 
-[View my portfolio](https://ari-j3104.github.io/portfolio-Ari-J3104.github.io/)
+[View my portfolio](https://ari-j3104.github.io/)
 
 This is a static GitHub Pages website. Open `index.html` in a browser to preview the site locally. All site paths are relative, so the same files work in a project subdirectory.
 
